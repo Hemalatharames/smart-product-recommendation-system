@@ -6,16 +6,16 @@ It features a **responsive Bootstrap-powered UI** for a clean and mobile-friendl
 
 ---
 
-## 🚀 Features
-- 🔍 **Smart Search with Autocorrect** – Corrects spelling mistakes using RapidFuzz.  
-- 📊 **Content-Based Recommendations** – Uses TF-IDF + cosine similarity for relevant product suggestions.  
-- 📝 **User Reviews** – Add and store reviews directly on the product page.  
-- 🔄 **Dynamic Updates** – Recommendations update instantly after a new review is added.  
-- 🎨 **Responsive UI** – Built with Bootstrap for a modern and adaptive interface.  
+## Features
+-  **Smart Search with Autocorrect** – Corrects spelling mistakes using RapidFuzz.  
+-  **Content-Based Recommendations** – Uses TF-IDF + cosine similarity for relevant product suggestions.  
+-  **User Reviews** – Add and store reviews directly on the product page.  
+-  **Dynamic Updates** – Recommendations update instantly after a new review is added.  
+-  **Responsive UI** – Built with Bootstrap for a modern and adaptive interface.  
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Backend:** Python, Flask  
 - **Frontend:** HTML, Bootstrap  
 - **Data Processing:** Pandas, Scikit-learn (TF-IDF)  
