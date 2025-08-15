@@ -1,0 +1,290 @@
+id,name,description,reviews
+1,Wide-Leg Trousers,"Comfortable and flowy, perfect for casual and office wear.",Very soft and breathable; Looks classy and elegant; Fits perfectly
+2,Skinny Jeans,Stretchy and flattering denim for everyday wear.,Great fit and comfy; Best jeans I've ever worn; Color stays after wash;good fit
+3,High-Waisted Culottes,Chic and comfortable with a flattering silhouette.,Stylish and comfy; Fabric feels premium; Perfect for summer
+4,Cargo Pants,Trendy utility pants with multiple pockets.,Great for travel; Love the rugged style; Fabric is durable
+5,Tapered Trousers,Slim-fit trousers suitable for formal and casual settings.,Nice material and fit; Works well for office; Very comfortable
+6,Palazzo Pants,Flowy and breathable with wide legs.,Very fashionable; Feels like wearing nothing; Excellent for hot weather
+7,Bootcut Jeans,Classic bootcut design with stretch.,"Perfect length; Feels premium; Not too tight, just right"
+8,Drawstring Linen Pants,Lightweight linen with adjustable waist.,Breathable and soft; Great for beach days; Love the relaxed look
+9,Straight-Leg Trousers,Clean and structured design ideal for workwear.,Very professional look; Love the fit; Easy to iron
+10,Printed Palazzo Pants,Vibrant prints on breathable fabric.,Very colorful and comfy; Everyone complimented me; Soft material
+11,Paperbag Waist Pants,Trendy high-waisted with tie belt.,Super cute style; Cinches the waist nicely; Fabric is smooth
+12,Ankle-Length Chinos,Casual pants that end at the ankle.,Good for short people; Very comfy; Pairs well with sneakers
+13,Jogger Pants,Sporty yet fashionable with cuffed ankles.,Soft and cozy; Great for lounging; Nice quality material
+14,Flared Pants,Retro-inspired flares for a bold look.,Very unique and stylish; Got lots of compliments; Stretchy fit
+15,Slit Hem Pants,Slight slits at the hem for a modern twist.,Love the detailing; Not your average pants; Great quality
+16,Baggy Denim Pants,Oversized and loose for street style.,Trendy and comfy; Fabric is thick; Nice oversized fit
+17,Velvet Trousers,Soft velvet with a luxurious touch.,Feels elegant; Great for parties; Material is so soft
+18,Harem Pants,Relaxed fit with a drop crotch.,So comfy!; Unique style; Lightweight and breezy
+19,Leather Pants,Faux leather with stretch and shine.,Super edgy; Great for night outs; Surprisingly comfortable
+20,Pinstripe Trousers,Classic pinstripes for formal wear.,Looks very professional; Love the cut; Quality tailoring
+21,Plaid Pants,Trendy checkered pattern.,Perfect for winter looks; Great fit; Stylish design
+22,Cropped Pants,Ends above ankle with a clean hem.,Very chic; Works with heels and flats; Good material
+23,Satin Pants,Smooth satin for a sleek finish.,Feels luxurious; Shiny but elegant; True to size
+24,Front-Slit Trousers,Slits in front hem for flare and movement.,Makes legs look long; Love the design; Got compliments
+25,Elastic Waist Pants,Full elastic band for comfort.,Very easy to wear; Stretchy waistband; Great for daily use
+26,Wrap Pants,Wrap-style closure with tie belt.,Very unique; Feels like a skirt-pant mix; Light and soft;good fabric
+27,Denim Culottes,Wide-legged cropped denim.,Comfy and fashionable; Nice casual look; Good material;really good clothing material
+28,Embroidered Linen Pants,"Light and breathable, with delicate embroidery.","The embroidery is stunning; Nice fabric, good for warm weather; Comfortable fit and light to wear"
+29,Buttoned Culottes,"Trendy and casual, with a front button detail.",Stylish and roomy; Buttons are secure and add a nice touch; Pairs well with crop tops
+30,Formal Slim Pants,"Sleek, tapered fit ideal for office and formal events.","My go-to for work; Very slim fit, size up if needed; Looks sharp and professional"
+31,Bootcut Pants,"Classic bootcut style, flattering on all body types.",Bootcut is back! Love it; Perfect length for heels; Very slimming on the legs
+32,Tie-Waist Trousers,Features a fabric belt for adjustable fit and style.,Tie design is fashionable; Fits well around the waist; Fabric is soft and breathable
+34,Fleece Jogger Pants,Soft fleece material for ultimate comfort.,So cozy for home wear; Warm and snuggly; Great for lazy days
+35,Printed Lounge Pants,Fun prints perfect for lounging and casual wear.,Love the prints!; Super soft; My favorite for chilling
+36,Corduroy Flare Pants,Vintage vibe with flared corduroy fabric.,"Looks retro, I love it; Soft and thick; Stylish in winter"
+37,Two-Tone Track Pants,Unique two-color design with sporty vibes.,Great for gym; Love the design contrast; Stretchy and easy to move in
+38,Slouchy Drawstring Pants,Relaxed fit with adjustable drawstring waist.,Very roomy; Perfect for travel; Easy to wear
+39,Ribbed Knit Pants,Stretchy and textured knit material.,Nice ribbed texture; Hugs the body well; Good for casual outings
+40,Checkered Slim Pants,Stylish checkered print with a slim fit.,Love the pattern; Looks trendy; Nice fit and length
+41,Faux Leather Pants,"Sleek leather look, cruelty-free material.",Looks expensive; Easy to clean; Fits perfectly
+42,Velvet Palazzo Pants,Luxurious velvet fabric with a wide-leg style.,So elegant; Perfect for parties; Soft and rich
+43,Patchwork Denim Pants,Unique patchwork style with mixed denim shades.,Trendy and bold; Nice stitching; Different from usual jeans
+44,Cuffed Casual Pants,Casual style with cuffed hems for a neat look.,Easy to pair; Looks clean; Good everyday pants
+45,Zip-Up Straight Pants,Classic straight pants with a front zipper.,Zipper works fine; Fits just right; Nice basic pants
+46,Side-Stripe Pants,Athleisure style with colored stripes on the sides.,Love the stripes; Very sporty; Goes with anything
+47,Sequin Party Pants,Shiny sequins all over for a party-ready look.,So shiny!; Great for night outs; Got many compliments
+48,Ruched High-Rise Pants,Gathered detailing adds texture to high-rise fit.,Love the ruching; Comfortable waist; Very flattering
+49,Cargo Utility Pants,Functional with side pockets and rugged look.,Pockets are useful; Cool street style; Durable fabric
+50,Drape Front Trousers,"Elegant draped front design, ideal for formal wear.",Very graceful; Looks classy; Perfect for dinners
+51,Raw Hem Jeans,Trendy raw-edge hem with a casual vibe.,Cool unfinished look; Very comfy; Fits my style
+52,Wrap Style Pants,Overlapping fabric in front for a wrap effect.,Unique look; Love the fit; Gets compliments
+53,High Waist Belted Pants,Includes belt for extra waist definition.,The belt is a nice bonus; Snatches the waist well; Perfect for work outfits
+54,Men's Cotton Shirt,Lightweight cotton shirt for everyday comfort.,Soft and breathable; Great fit; Perfect for summer
+55,Men's Casual Shirt,"Casual style with button-down collar, ideal for outings.",Looks stylish; Comfortable fabric; Easy to iron
+56,Men's Printed Shirt,Trendy printed design for a fashionable look.,Print quality is great; Fits well; Colors are vibrant
+57,Men's Formal Shirt,Classic formal shirt for office wear.,Perfect office wear; Crisp fabric; Professional look
+58,Women's Formal Shirt,Slim-fit formal shirt for a polished appearance.,Elegant and comfy; Great for office; Quality stitching
+59,Women's Casual Top,Light and airy top for casual outings.,Lovely colors; Comfortable; Goes with jeans and skirts
+60,Women's Cotton Kurti,Breathable cotton kurti with stylish patterns.,Soft material; Perfect for daily wear; Great stitching
+61,Denim Skirt,Classic denim skirt with a modern fit.,Perfect length; Good stretch; Looks trendy
+62,Floral Maxi Dress,Flowy maxi dress with floral prints.,Beautiful design; Light and comfortable; Perfect for summer
+63,Women's Leggings,Stretchable cotton leggings for daily wear.,Fits perfectly; Soft fabric; Good quality
+64,Sports Leggings,Moisture-wicking leggings for workouts.,Great stretch; Breathable; Perfect for gym
+65,Men's Formal Loafers,Elegant leather loafers for office and formal events.,Looks premium; Comfortable to walk; Great grip
+66,Men's Formal Shoes,Polished leather shoes for formal occasions.,Shiny finish; Comfortable; Fits perfectly
+67,Men's Sports Shoes,Lightweight running shoes for daily workouts.,Good cushioning; Stylish look; Durable
+68,Women's Sports Shoes,Breathable sports shoes with cushioned sole.,Very comfy; Perfect for jogging; Lightweight
+69,Men's Exercise Shoes,Flexible and breathable for gym sessions.,Good grip; Fits well; Stylish design
+70,Women's Sandals,Comfortable and stylish flat sandals.,Pretty look; Comfortable straps; Perfect for casual wear
+71,Men's Analog Watch,Classic analog watch with leather strap.,Elegant design; Accurate time; Comfortable to wear
+72,Men's Smart Watch,Feature-rich smartwatch with fitness tracking.,Good battery; Useful features; Stylish display
+73,Women's Analog Watch,Slim and elegant analog watch.,Looks classy; Perfect for parties; Comfortable strap
+74,Women's Smart Watch,Smartwatch with heart rate and step tracking.,Easy to use; Accurate tracking; Stylish look
+75,Leather Belt,Genuine leather belt for formal and casual outfits.,Good quality leather; Fits well; Stylish buckle
+76,Men's Wallet,Slim leather wallet with multiple compartments.,Durable; Compact design; Holds cards well
+77,Women's Handbag,Spacious handbag with elegant design.,Stylish; Good storage; High-quality material
+78,Sunglasses,UV-protection sunglasses for men and women.,Good sun protection; Stylish frame; Lightweight
+79,Men's Jacket,Warm winter jacket with hood.,Keeps warm; Comfortable; Good fit
+80,Women's Jacket,Stylish jacket for winter outings.,Fashionable; Warm; Comfortable
+81,Hoodie,Unisex hoodie with soft lining.,Very cozy; Good for winter; Stylish fit
+82,Bedsheet Set,Soft cotton bedsheet with pillow covers.,Smooth fabric; Colors don’t fade; Comfortable
+83,Pillow Cover Set,Set of 4 soft pillow covers.,Nice stitching; Soft texture; Fits pillows well
+84,Cotton Bath Towel,Highly absorbent cotton towel.,Soft and thick; Dries quickly; Good size
+85,Face Towel,Small cotton towel for daily use.,Soft on skin; Good absorbency; Easy to wash
+86,Curtains,Set of curtains with modern prints.,Beautiful prints; Good fabric; Blocks sunlight well
+87,Men's Raincoat,Waterproof raincoat with hood.,Keeps dry; Lightweight; Easy to fold
+88,Women's Raincoat,Stylish raincoat for rainy days.,Looks good; Keeps dry; Comfortable to wear
+89,Scarf,Warm scarf with soft texture.,Keeps warm; Stylish accessory; Soft material
+90,Cap,Unisex cap for casual wear.,Good fit; Stylish; Protects from sun
+91,Men's Polo T-Shirt,Classic polo shirt for casual and semi-formal use.,Good material; Comfortable; Perfect fit
+92,Women's Crop Top,Trendy crop top for casual outings.,Stylish look; Comfortable; Fits well
+93,Men's Kurta,Traditional cotton kurta for festive occasions.,Soft fabric; Perfect fit; Elegant look
+94,Women's Saree,Beautiful printed saree with blouse piece.,Lightweight; Elegant; Great quality
+95,Men's Sweatshirt,Warm sweatshirt for winter days.,Soft inside; Good stitching; Comfortable fit
+96,Women's Sweater,Cozy knitted sweater for cold days.,Very warm; Stylish; Good fabric quality
+97,Men's Track Pants,Lightweight pants for workouts and jogging.,Very comfortable; Breathable; Perfect for gym
+98,Women's Palazzo Pants,Wide-leg palazzo for a breezy feel.,Very stylish; Comfortable; Perfect for summer
+99,Men's Denim Jacket,Trendy denim jacket for casual wear.,Looks cool; Good material; Perfect fit
+100,Women's Denim Jacket,Fitted denim jacket for a chic look.,Stylish; Durable; Comfortable
+101,Men's Chinos,Slim-fit chinos for semi-formal and casual wear.,Good fit; Comfortable fabric; Stylish look
+102,Women's Chinos,Comfortable and stretchable chinos.,Perfect for office; Looks elegant; Fits perfectly
+103,Men's Graphic T-Shirt,Casual T-shirt with trendy graphic prints.,Cool design; Comfortable; Good quality fabric
+104,Women's Graphic T-Shirt,Soft cotton T-shirt with printed designs.,Nice print; Fits well; Comfortable
+105,Men's Hooded Sweatshirt,Warm hoodie with adjustable drawstring.,Keeps warm; Stylish; Comfortable fit
+106,Women's Hooded Sweatshirt,Fashionable hoodie for casual wear.,Good quality; Cozy; Looks trendy
+107,Men's Blazer,Slim-fit blazer for formal occasions.,Perfect fit; Professional look; Quality stitching
+108,Women's Blazer,Elegant blazer for office and events.,Looks classy; Comfortable; Good tailoring
+109,Men's Suit,Two-piece suit for formal wear.,Perfect cut; Elegant; High-quality fabric
+110,Women's Formal Dress,Knee-length dress for office wear.,Elegant style; Comfortable; Professional look
+111,Men's Joggers,Sporty joggers with tapered fit.,Very comfy; Stylish; Good quality
+112,Women's Joggers,Casual joggers for lounging and outings.,Soft fabric; Perfect fit; Great for travel
+113,Men's Cargo Shorts,Utility shorts with multiple pockets.,Durable; Comfortable; Great for summer
+114,Women's Shorts,Casual cotton shorts for summer wear.,Lightweight; Comfy; Stylish look
+115,Men's Flip Flops,Comfortable beachwear flip flops.,Good grip; Lightweight; Perfect for summer
+116,Women's Flip Flops,Stylish and comfortable flip flops.,Soft sole; Looks cute; Durable
+117,Men's Running Shoes,Lightweight running shoes with extra cushioning.,Perfect for jogging; Comfortable; Stylish
+118,Women's Running Shoes,Breathable running shoes with good grip.,Good for workouts; Fits well; Stylish
+119,Men's Hiking Boots,Rugged boots for trekking and hiking.,Durable; Waterproof; Comfortable
+120,Women's Hiking Boots,Lightweight boots for outdoor activities.,Comfortable fit; Good grip; Stylish
+121,Men's Leather Jacket,Classic leather jacket with zipper closure.,Looks premium; Keeps warm; Stylish fit
+122,Women's Leather Jacket,Faux leather jacket for chic look.,Trendy; Comfortable; Good material
+123,Men's Waistcoat,Formal waistcoat for events and office wear.,Perfect fit; Looks smart; Quality fabric
+124,Women's Shrug,Lightweight shrug for layering.,Stylish; Comfortable; Good fabric
+125,Men's Beanie,Knitted winter beanie hat.,Keeps warm; Fits well; Stylish
+126,Women's Beanie,Soft beanie for winter days.,Warm and cozy; Stylish; Comfortable
+127,Men's Gloves,Warm gloves for winter.,Soft inside; Good grip; Keeps hands warm
+128,Women's Gloves,Fashionable gloves with touch-screen feature.,Warm; Stylish; Comfortable
+129,Men's Scarf,Wool scarf for cold weather.,Very warm; Soft; Stylish
+130,Women's Scarf,Light cotton scarf for casual wear.,Comfortable; Pretty design; Good size
+131,Men's Analog-Digital Watch,Hybrid watch with both analog and digital display.,Good features; Stylish; Comfortable strap
+132,Women's Analog-Digital Watch,Fashionable hybrid watch with multi-function.,Stylish; Good quality; Useful features
+133,Men's Backpack,Durable backpack for work and travel.,Spacious; Comfortable straps; Good quality
+134,Women's Backpack,Stylish and functional backpack.,Perfect for college; Good storage; Looks trendy
+135,Laptop Bag,Protective laptop bag with multiple compartments.,Durable; Lightweight; Good padding
+136,Travel Duffle Bag,Spacious duffle bag for trips.,Large capacity; Strong handles; Good quality
+137,Men's Wallet & Belt Combo,Gift set with leather wallet and belt.,Great combo; Good leather; Perfect gift
+138,Women's Clutch,Elegant clutch for parties and events.,Stylish; Fits essentials; Good quality
+139,Men's Formal Tie,Silk tie for office and formal occasions.,Soft silk; Looks elegant; Perfect length
+140,Women's Hairband,Fashionable hairband with embellishments.,Comfortable; Pretty design; Durable
+141,Bathrobe,Soft cotton bathrobe for men and women.,Very comfortable; Absorbent; Good fit
+142,Men's Tracksuit,Full tracksuit for sports and jogging.,Comfortable; Breathable; Stylish
+143,Women's Tracksuit,Stylish tracksuit for workouts and travel.,Good fit; Comfy; Trendy design
+144,Men's Vest,Cotton vest for layering or gym wear.,Soft; Good fit; Comfortable
+145,Women's Camisole,Soft camisole for layering.,Comfortable; Fits well; Good fabric
+146,Men's Thermal Wear,Warm thermal top and bottom set.,Keeps warm; Comfortable; Good fit
+147,Women's Thermal Wear,Thermal wear for winter days.,Soft fabric; Warm; Perfect fit
+148,Men's Kurta Pajama Set,Traditional set for festive occasions.,Good quality; Comfortable; Elegant look
+149,Women's Anarkali Suit,Traditional dress for weddings and events.,Beautiful design; Comfortable; Perfect fit
+150,Unisex Rain Boots,Waterproof boots for rainy weather.,Keeps feet dry; Comfortable; Durable
+151,Men's Sherwani,Elegant sherwani for weddings and festive occasions.,Rich fabric; Perfect fit; Looks royal
+152,Men's Kurta with Jacket,Traditional kurta paired with a Nehru jacket.,Stylish combo; Comfortable; Perfect for functions
+153,Men's Dhoti Kurta,Classic Indian attire for cultural events.,Comfortable fabric; Perfect length; Traditional look
+154,Men's Pathani Suit,Long kurta with matching salwar pants.,Unique style; Comfortable; Looks great
+155,Men's Angrakha Kurta,Designer kurta with side tie-up style.,Beautiful design; Comfortable; Perfect for festivals
+156,Women's Saree with Blouse,Traditional saree with matching blouse piece.,Elegant design; Soft fabric; Perfect for weddings
+157,Women's Silk Saree,Luxurious silk saree with heavy border.,Rich color; High quality; Perfect for festive wear
+158,Women's Cotton Saree,Lightweight cotton saree for daily wear.,Very comfortable; Easy to drape; Stylish look
+159,Women's Chiffon Saree,Flowy chiffon saree for parties.,Beautiful drape; Light fabric; Looks elegant
+160,Women's Lehenga Choli,Designer lehenga with matching choli and dupatta.,Heavy embroidery; Gorgeous look; Perfect for functions
+161,Women's Salwar Kameez,Comfortable and stylish daily wear suit.,Good fabric; Perfect fit; Easy to wash
+162,Women's Palazzo Suit,Trendy palazzo with matching kameez.,Stylish and comfy; Elegant design; Perfect for gatherings
+163,Men's Kerchief Pack,Soft cotton kerchief set of 3.,Very absorbent; Good size; Soft fabric
+164,Women's Kerchief Pack,Printed kerchief set of 3 for women.,Pretty designs; Soft; Easy to carry
+165,Men's Wool Shawl,Warm and elegant wool shawl for winter.,Soft fabric; Keeps warm; Stylish look
+166,Women's Pashmina Shawl,Luxurious pashmina shawl for special occasions.,Soft touch; Elegant; Premium quality
+167,Men's Formal Combo Set,Shirt and pant combo for office wear.,Perfect fit; Good fabric; Value for money
+168,Women's Casual Combo Set,Top and legging combo for daily wear.,Comfortable; Stylish; Perfect for outings
+169,Men's Ethnic Combo Set,Kurta and pyjama combo with dupatta.,Looks traditional; Comfortable; Perfect for festivals
+170,Women's Saree Combo Set,Pack of two sarees with blouses.,Great value; Stylish designs; Comfortable fabric
+171,Women's Kurtis Pack,Set of 3 stylish kurtis for casual wear.,Good fabric; Elegant prints; Perfect fit
+172,Men's Party Wear Blazer,Stylish blazer for parties and functions.,Perfect fit; Trendy; Premium quality
+173,Women's Gown,Elegant gown for evening events.,Beautiful design; Comfortable; Premium feel
+174,Men's Half-Sleeve Shirt,Cotton shirt ideal for summer wear.,Breathable fabric; Comfortable; Looks neat
+175,Women's Long Skirt,Flowy skirt with ethnic prints.,Comfortable; Stylish; Soft fabric
+176,Men's Casual Jacket,Lightweight jacket for daily wear.,Trendy; Comfortable; Perfect for travel
+177,Women's Shrug with Embroidery,Light shrug with delicate embroidery.,Stylish; Soft fabric; Perfect for layering
+178,Men's Short Kurta,Casual short kurta for daily wear.,Comfortable; Stylish; Easy to maintain
+179,Women's Dupatta,Cotton dupatta with block prints.,Soft fabric; Pretty design; Matches many outfits
+180,Men's Hooded Ethnic Jacket,Ethnic style jacket with hood.,Unique style; Comfortable; Warm fabric
+181,Men's Silk Kurta,Shiny silk kurta perfect for festive occasions.,Rich color; Premium fabric; Looks grand
+182,Men's Wedding Sherwani Set,Sherwani with churidar and dupatta.,Perfect wedding attire; High quality; Looks royal
+184,Women's Banarasi Saree,Traditional Banarasi silk saree.,Luxurious fabric; Beautiful weave; Perfect for celebrations
+185,Men's Linen Kurta,Breathable linen kurta for summer wear.,Soft fabric; Comfortable; Stylish look
+186,Women's Lehenga Set with Dupatta,Designer lehenga choli set.,Heavy embroidery; Gorgeous colors; Perfect for weddings
+187,Men's Wool Kurta Set,Winter kurta with warm fabric.,Keeps warm; Stylish; Comfortable fit
+188,Women's Silk Suit Set,Silk salwar suit with dupatta.,Elegant; Perfect for formal events; Comfortable fabric
+189,Men's Kurta with Embroidery,Designer kurta with detailed embroidery work.,Premium look; Unique design; Perfect fit
+190,Women's Printed Saree,Lightweight printed saree for casual wear.,Bright colors; Easy to drape; Comfortable fabric
+191,Men's Formal Waistcoat,Classic waistcoat for formal events.,Perfect fit; Premium fabric; Stylish look
+192,Women's Designer Shawl,Shawl with sequin work for party wear.,Beautiful sparkle; Soft touch; Elegant
+193,Men's Cotton Dhoti,Traditional dhoti for rituals and functions.,Comfortable; Perfect size; Good quality fabric
+194,Women's Net Saree,Party wear net saree with embroidery.,Lightweight; Stylish; Elegant drape
+195,Men's Kurta Pajama with Stole,Complete ethnic set with stole.,Great for weddings; Premium fabric; Looks traditional
+196,Women's Bridal Lehenga,Heavy bridal lehenga choli with dupatta.,Luxurious embroidery; Beautiful color; Grand look
+197,Men's Short-Sleeve Linen Shirt,Casual and breathable linen shirt.,Comfortable; Perfect for summer; Stylish
+198,Women's Cotton Night Suit,Soft cotton nightwear set.,Comfortable; Breathable fabric; Cute prints
+199,Men's Ethnic Nehru Jacket,Classic Nehru jacket for layering over kurtas.,Elegant look; Comfortable; Perfect for events
+200,Women's Festive Skirt Set,Skirt with crop top and dupatta.,Stylish; Comfortable; Perfect for parties
+201,Lipstick Set,Matte and glossy shades for all occasions.,Long-lasting colors; Smooth application; Beautiful shades
+202,Liquid Foundation,"Lightweight, full coverage formula.",Blends well; Feels light on skin; Great for daily wear
+203,Kajal Pencil,Intense black kajal for defined eyes.,Smudge-proof; Long-lasting; Easy to apply
+204,Perfume Spray,Floral fragrance for a refreshing feel.,Stays all day; Not overpowering; Fresh scent
+205,Nail Polish Combo,Set of vibrant nail colors.,Dries quickly; Chip-resistant; Lovely shades
+206,Makeup Brush Set,10-piece professional makeup brushes.,Soft bristles; Easy to use; Great quality
+207,BB Cream,Moisturizing cream with light coverage.,Hydrates skin; Blends easily; Natural finish
+208,Face Powder,Translucent powder for oil control.,Keeps skin matte; Light feel; Great for touch-ups
+209,Blush Palette,Variety of shades for all skin tones.,Highly pigmented; Easy to blend; Lovely colors
+210,Eye Shadow Kit,Palette with 12 shimmer and matte shades.,Great pigmentation; Long-lasting; Minimal fallout
+211,Hair Clips Set,Pack of colorful and stylish clips.,Strong grip; Cute designs; Good for daily use
+212,Hair Bands,Soft stretchable bands for all hair types.,Comfortable; Doesn’t pull hair; Durable
+213,Hair Scrunchies,Set of 6 soft fabric scrunchies.,Gentle on hair; Cute colors; Good elasticity
+214,Hair Pins,Metal pins for secure hairstyles.,Strong hold; Rust-resistant; Useful for styling
+215,Hair Scarf,Printed scarf for fashionable looks.,Soft material; Versatile; Beautiful patterns
+216,Shampoo,Gentle cleansing shampoo for all hair types.,Leaves hair soft; Pleasant fragrance; No harsh chemicals
+217,Conditioner,Nourishing formula for silky hair.,Makes hair smooth; Easy to rinse; Works well
+218,Hair Oil,Natural oil blend for healthy hair.,Non-sticky; Strengthens hair; Adds shine
+219,Hair Serum,Smooths frizz and adds shine.,Lightweight; Smells nice; Works instantly
+220,Hair Mask,Deep conditioning for damaged hair.,Restores moisture; Softens hair; Salon-like results
+221,Cotton Fabric Roll,High-quality plain cotton material.,Soft texture; Easy to sew; Breathable
+222,Silk Fabric Roll,Shiny smooth silk for dresses.,Elegant look; Rich feel; Easy to drape
+223,Denim Cloth,Durable fabric for jeans and jackets.,Strong weave; Classic style; Versatile use
+224,Linen Material,Cool and airy fabric for summer wear.,Natural feel; Comfortable; Easy to maintain
+225,Velvet Fabric,Rich and plush velvet material.,Luxurious touch; Soft; Perfect for winter outfits
+226,Leather Wallet,Classic leather wallet for men.,Slim design; Good stitching; Durable
+227,Handbag,Trendy handbag for women.,Spacious; Stylish; Good quality
+228,Belt Set,Formal and casual belts combo.,Strong buckle; Nice designs; Good fit
+230,Jewelry Set,Necklace and earrings combo.,Elegant design; Lightweight; Perfect for parties
+231,Earrings Pack,Set of 6 pairs in different styles.,Trendy; Good quality; Comfortable to wear
+232,Bangle Set,Colorful bangles for traditional wear.,Vibrant; Fits well; Great for functions
+235,Winter Gloves,Warm knitted gloves.,Keeps hands warm; Soft inside; Good quality
+236,Woolen Sweater,Cozy sweater for winter.,Warm; Stylish; Fits perfectly
+238,Jacket,Water-resistant casual jacket.,Keeps you dry; Light and comfy; Good pockets
+239,Raincoat,Light raincoat with hood.,Waterproof; Easy to fold; Good quality
+240,Blanket,Soft warm blanket for winter.,Very cozy; Good size; Washes well
+244,Cotton Towel,Soft and absorbent bath towel.,Dries quickly; Feels nice; Good size
+245,Face Towel Pack,Set of 3 small towels.,Soft on skin; Absorbs well; Easy to wash
+247,Doormat,Non-slip doormat for home.,Good grip; Easy to clean; Durable
+248,Apron,Cooking apron with pockets.,Good material; Protects clothes; Comfortable
+249,Oven Gloves,Heat-resistant gloves for kitchen use.,Protects hands; Comfortable; Washable
+250,Cooking Utensil Set,Non-stick friendly kitchen tools.,Durable; Lightweight; Easy to clean
+251,Water Bottle,Insulated stainless steel bottle.,Keeps drinks hot/cold; Leak-proof; Good size
+252,Lunch Box,3-compartment stainless steel lunch box.,Keeps food fresh; Easy to carry; Durable
+253,Travel Bag,Spacious travel bag with compartments.,Lightweight; Strong zippers; Good for trips
+254,Backpack,Casual backpack for school/office.,Spacious; Comfortable straps; Durable
+255,Trolley Bag,Hard shell suitcase for travel.,Lightweight; Good wheels; Secure lock
+257,Smartphone Cover,Shockproof back cover for phones.,Fits well; Good grip; Durable
+258,Power Bank,10000mAh portable charger.,Charges fast; Compact size; Reliable
+259,Smart Speaker,Voice-controlled smart speaker.,Good sound; Easy setup; Works well
+260,Headphones,Wireless over-ear headphones.,Great sound; Comfortable; Long battery life
+261,Earbuds,True wireless Bluetooth earbuds.,Clear sound; Good battery; Compact
+262,Smartwatch,Fitness tracking smartwatch.,Tracks steps; Looks stylish; Accurate sensors
+263,Analog Watch,Classic wristwatch for men and women.,Elegant look; Accurate time; Durable
+264,Wall Clock,Stylish wall clock for home.,Looks nice; Easy to read; Silent movement
+265,Table Lamp,LED desk lamp with brightness control.,Good light; Adjustable; Energy saving
+266,Fairy Lights,String lights for decoration.,Beautiful glow; Easy to hang; Safe to use
+267,Photo Frame Set,Set of 3 decorative frames.,Looks elegant; Good quality; Easy to hang
+268,Plant Pot,Decorative ceramic plant pot.,Looks cute; Good size; Durable
+269,Artificial Plant,Realistic-looking artificial plant.,Adds greenery; No maintenance; Lightweight
+270,Flower Vase,Glass vase for fresh flowers.,Elegant; Sturdy; Good size
+271,Serving Tray,Wooden tray for serving.,Strong; Easy to carry; Looks nice
+272,Dinner Set,16-piece ceramic dinner set.,Elegant design; Good quality; Easy to clean
+273,Cutlery Set,Stainless steel spoon and fork set.,Durable; Comfortable grip; Shiny finish
+274,Pressure Cooker,5L aluminum pressure cooker.,Cooks fast; Good build; Safe handle
+275,Frying Pan,Non-stick frying pan.,Even heating; Easy to clean; Lightweight
+276,Induction Stove,Portable induction cooktop.,Heats quickly; Energy efficient; Safe to use
+277,Gas Stove,2-burner stainless steel stove.,Strong build; Works well; Easy maintenance
+278,Microwave Oven,20L solo microwave oven.,Cooks evenly; Easy to use; Good quality
+279,Refrigerator,190L single door fridge.,Keeps food fresh; Energy saving; Good storage
+280,Washing Machine,6kg top load washing machine.,Cleans well; Easy to operate; Low noise
+281,Ceiling Fan,3-blade high-speed ceiling fan.,Good airflow; Quiet; Energy efficient
+282,Table Fan,Portable electric table fan.,Strong wind; Light; Adjustable head
+283,Air Cooler,Room air cooler with ice chamber.,Keeps room cool; Easy to move; Works well
+284,Room Heater,Portable room heater.,Heats fast; Safe to use; Compact
+285,Vacuum Cleaner,Bagless dry vacuum cleaner.,Strong suction; Easy to clean; Lightweight
+286,Iron Box,Steam iron with non-stick soleplate.,Heats quickly; Glides smoothly; Easy to use
+287,Sewing Machine,Compact electric sewing machine.,Easy to use; Portable; Works well
+288,Hair Dryer,Powerful hair dryer with heat settings.,Dries quickly; Lightweight; Good build
+289,Hair Straightener,Ceramic plates for smooth hair.,Heats fast; Easy to use; Long cord
+290,Hair Curler,Curling wand for stylish hair.,Works well; Heats quickly; Creates nice curls
+291,Perfume Gift Set,Mini perfumes in different scents.,Good variety; Long-lasting; Nice packaging
+292,Men's Grooming Kit,"Shaver, trimmer, and grooming tools.",Works great; Easy to handle; Good quality
+293,Women's Beauty Kit,Makeup essentials in a pouch.,Great set; Useful products; Good value
+294,Face Wash,Gentle cleanser for all skin types.,Refreshes skin; Light fragrance; Works well
+295,Moisturizer,Hydrating cream for soft skin.,Absorbs quickly; Non-greasy; Good for daily use
+296,Sunscreen,SPF 50 sunscreen lotion.,Protects well; Light texture; No white cast
+297,Body Lotion,Moisturizing lotion for smooth skin.,Keeps skin soft; Smells good; Long-lasting
+298,Shower Gel,Refreshing body wash.,Foams well; Pleasant fragrance; Gentle on skin
+299,Deodorant Spray,Keeps you fresh all day.,Long-lasting; Nice scent; No irritation
+300,Hand Cream,Nourishing cream for soft hands.,Absorbs fast; Feels light; Nice fragrance
